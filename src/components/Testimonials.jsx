@@ -11,7 +11,7 @@ const Testimonials = () => {
           <div className="text-center reveal">
             <p className="eyebrow text-[var(--emerald)]">Beyond Instagram</p>
             <h2 className="font-display text-4xl sm:text-5xl mt-4 text-[var(--emerald-deep)]">
-              Why a website matters for Styler.
+              Why a website matters for Jain Interior Gallery.
             </h2>
             <p className="text-sm mt-4 max-w-lg mx-auto text-gray-600">
               Instagram builds awareness. A website converts that awareness into booked consultations.
@@ -71,7 +71,7 @@ const Testimonials = () => {
             <div className="testi-card w-[320px] sm:w-[380px] shrink-0 bg-[var(--beige)] blueprint-corner p-8">
               <div className="flex gap-1 mb-4 text-[var(--gold)]">★★★★★</div>
               <p className="text-sm leading-relaxed text-[var(--charcoal)]">
-                Styler turned our builder-flat into something we're proud to invite people into. The 3D renders matched the final result almost exactly.
+                Jain Interior Gallery turned our builder-flat into something we're proud to invite people into. The 3D renders matched the final result almost exactly.
               </p>
               <div className="mt-6 flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full flex items-center justify-center font-display bg-[var(--emerald)] text-[var(--ivory)]">A</div>
@@ -93,7 +93,7 @@ const Testimonials = () => {
             <div className="testi-card w-[320px] sm:w-[380px] shrink-0 bg-[var(--beige)] blueprint-corner p-8">
               <div className="flex gap-1 mb-4 text-[var(--gold)]">★★★★★</div>
               <p className="text-sm leading-relaxed text-[var(--charcoal)]">
-                Styler turned our builder-flat into something we're proud to invite people into. The 3D renders matched the final result almost exactly.
+                Jain Interior Gallery turned our builder-flat into something we're proud to invite people into. The 3D renders matched the final result almost exactly.
               </p>
               <div className="mt-6 flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full flex items-center justify-center font-display bg-[var(--emerald)] text-[var(--ivory)]">A</div>

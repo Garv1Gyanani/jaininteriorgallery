@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <section id="home" className="relative min-h-screen flex items-end bg-[var(--emerald-deep)]">
       <div className="absolute inset-0">
-        <img src="/banner.webp" alt="Luxury living room designed by Styler Interior Design Studio" className="w-full h-full object-cover opacity-50" />
+        <img src="/banner.webp" alt="Luxury living room designed by Jain Interior Gallery" className="w-full h-full object-cover opacity-50" />
         <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(10,43,32,.55) 0%, rgba(10,43,32,.35) 40%, rgba(10,43,32,.95) 100%)' }}></div>
       </div>
 
@@ -13,16 +13,16 @@ const Hero = () => {
         <div className="text-[10px] tracking-[0.3em] text-[var(--gold)] opacity-70">26.9124° N, 75.7873° E</div>
       </div>
       <div className="absolute top-28 right-6 lg:right-10 hidden md:block hero-anim-1 text-right">
-        <div className="text-[10px] tracking-[0.3em] text-[var(--gold)] opacity-70">VAISHALI NAGAR — JAIPUR</div>
+        <div className="text-[10px] tracking-[0.3em] text-[var(--gold)] opacity-70">JHOTWARA — JAIPUR</div>
       </div>
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-10 pb-24 pt-40 w-full">
-        <p className="eyebrow hero-anim-1 mb-6">Luxury Interior Design Studio — Jaipur &amp; NCR</p>
+        <p className="eyebrow hero-anim-1 mb-6">PREMIUM HOME ESSENTIALS & DECOR — Jaipur &amp; NCR</p>
         <h1 className="hero-anim-2 font-display text-[13vw] leading-[0.98] sm:text-6xl lg:text-7xl xl:text-[5.5rem] max-w-4xl text-[var(--ivory)]">
-          Luxury interiors designed around your <span className="font-display-italic text-[var(--gold)]">lifestyle.</span>
+          Elevating homes with premium safety & <span className="font-display-italic text-[var(--gold)]">decor.</span>
         </h1>
         <p className="hero-anim-3 mt-8 max-w-xl text-base sm:text-lg text-[var(--beige)]">
-          Residential &nbsp;•&nbsp; Commercial &nbsp;•&nbsp; Modular Kitchens &nbsp;•&nbsp; Turnkey Projects
+          Invisible Grills &nbsp;•&nbsp; Mosquito Nets &nbsp;•&nbsp; Handmade Wall Art &nbsp;•&nbsp; Furniture
         </p>
 
         <div className="hero-anim-4 mt-10 flex flex-wrap gap-4">
@@ -33,20 +33,20 @@ const Hero = () => {
         {/* floating stats */}
         <div className="hero-anim-4 mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl">
           <div className="glass blueprint-corner px-5 py-5 float-anim" style={{ animationDelay: '0s' }}>
-            <div className="font-display text-2xl text-[var(--gold)]">Residential</div>
-            <div className="text-xs mt-1 tracking-wide text-[var(--beige)]">&amp; Commercial</div>
+            <div className="font-display text-2xl text-[var(--gold)]">Safety</div>
+            <div className="text-xs mt-1 tracking-wide text-[var(--beige)]">Invisible Grills & Nets</div>
           </div>
           <div className="glass blueprint-corner px-5 py-5 float-anim" style={{ animationDelay: '.4s' }}>
             <div className="font-display text-2xl text-[var(--gold)]">Jaipur</div>
             <div className="text-xs mt-1 tracking-wide text-[var(--beige)]">&amp; NCR Service Area</div>
           </div>
           <div className="glass blueprint-corner px-5 py-5 float-anim" style={{ animationDelay: '.8s' }}>
-            <div className="font-display text-2xl text-[var(--gold)]">Custom</div>
-            <div className="text-xs mt-1 tracking-wide text-[var(--beige)]">Designs, Every Time</div>
+            <div className="font-display text-2xl text-[var(--gold)]">Handmade</div>
+            <div className="text-xs mt-1 tracking-wide text-[var(--beige)]">Wall Art & Decor</div>
           </div>
           <div className="glass blueprint-corner px-5 py-5 float-anim" style={{ animationDelay: '1.2s' }}>
-            <div className="font-display text-2xl text-[var(--gold)]">Turnkey</div>
-            <div className="text-xs mt-1 tracking-wide text-[var(--beige)]">Execution</div>
+            <div className="font-display text-2xl text-[var(--gold)]">Furniture</div>
+            <div className="text-xs mt-1 tracking-wide text-[var(--beige)]">Indoor & Outdoor</div>
           </div>
         </div>
 

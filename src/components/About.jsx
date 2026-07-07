@@ -11,7 +11,7 @@ const About = () => {
           </h2>
           <div className="hairline w-24 my-8"></div>
           <p className="text-base leading-relaxed text-[var(--charcoal)]">
-            Styler Interior Design Studio is a Jaipur-based practice built on one conviction: a home should be
+            Jain Interior Gallery is a Jaipur-based practice built on one conviction: a home should be
             designed around the people in it, not a catalogue. From Vaishali Nagar, our team works across
             Jaipur &amp; NCR on residential and commercial interiors — from the first measured drawing to the
             final handover — with the same attention whether we're detailing a wardrobe shutter or planning
@@ -46,10 +46,10 @@ const About = () => {
         <div className="lg:col-span-7 relative reveal">
           <div className="grid grid-cols-2 gap-4">
             <div className="blueprint-corner overflow-hidden aspect-[3/4] mt-10">
-              <img src="/images/project_living_room.webp" alt="Styler Interior Design Studio — living space detail" className="w-full h-full object-cover" />
+              <img src="/images/project_living_room.webp" alt="Jain Interior Gallery — living space detail" className="w-full h-full object-cover" />
             </div>
             <div className="blueprint-corner overflow-hidden aspect-[3/4]">
-              <img src="/images/project_kitchen.webp" alt="Styler Interior Design Studio — dining space" className="w-full h-full object-cover" />
+              <img src="/images/project_kitchen.webp" alt="Jain Interior Gallery — dining space" className="w-full h-full object-cover" />
             </div>
           </div>
           <div className="absolute -bottom-8 left-8 right-8 glass-light blueprint-corner p-6 flex items-center gap-6">

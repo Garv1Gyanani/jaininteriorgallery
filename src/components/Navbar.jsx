@@ -8,11 +8,11 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-20">
         <a href="#home" className="flex items-center gap-3 group">
           <span className="relative w-11 h-11 flex items-center justify-center border border-[var(--gold)]">
-            <span className="font-display italic text-2xl text-[var(--gold)]">S</span>
+            <span className="font-display italic text-2xl text-[var(--gold)]">J</span>
           </span>
-          <span className="hidden sm:flex flex-col leading-none">
-            <span id="brandTop" className="font-display text-lg tracking-wide text-[var(--ivory)]">STYLER</span>
-            <span className="text-[10px] tracking-[0.3em] text-[var(--gold)]">INTERIOR DESIGN STUDIO</span>
+          <span className="flex flex-col leading-none">
+            <span id="brandTop" className="font-display text-base sm:text-lg tracking-wide text-[var(--ivory)]">Jain Interior Gallery</span>
+            <span className="hidden sm:block text-[10px] tracking-[0.3em] text-[var(--gold)] mt-0.5">INVISIBLE GRILLS & FURNITURE</span>
           </span>
         </a>
 

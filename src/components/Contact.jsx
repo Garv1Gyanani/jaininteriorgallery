@@ -28,7 +28,7 @@ const Contact = () => {
               </div>
               <div>
                 <p className="text-[10px] tracking-[0.2em] uppercase text-[var(--gold)]">Call Us</p>
-                <p className="text-lg mt-1 text-[var(--ivory)]">+91 91680 47444</p>
+                <p className="text-lg mt-1 text-[var(--ivory)]">+91 90242 77018</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -37,7 +37,7 @@ const Contact = () => {
               </div>
               <div>
                 <p className="text-[10px] tracking-[0.2em] uppercase text-[var(--gold)]">Email</p>
-                <p className="text-lg mt-1 text-[var(--ivory)]">hello@stylerinteriors.com</p>
+                <p className="text-lg mt-1 text-[var(--ivory)]">jaininteriorgallery4@gmail.com</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -46,7 +46,7 @@ const Contact = () => {
               </div>
               <div>
                 <p className="text-[10px] tracking-[0.2em] uppercase text-[var(--gold)]">Studio</p>
-                <p className="text-base mt-1 text-[var(--ivory)]">Vaishali Nagar, Jaipur, Rajasthan</p>
+                <p className="text-base mt-1 text-[var(--ivory)]">Kalwar Rd, Jagdamba Nagar, Pratik Nagar, Jhotwara, Jaipur, Rajasthan 302012</p>
               </div>
             </div>
           </div>

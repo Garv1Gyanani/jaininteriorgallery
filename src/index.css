@@ -1,24 +1,24 @@
 @import "tailwindcss";
 
 @theme {
-  --color-emerald: #0F3D2E;
-  --color-emerald-deep: #0A2B20;
-  --color-gold: #D4AF37;
-  --color-gold-light: #E8C766;
-  --color-ivory: #F8F5F0;
-  --color-charcoal: #1F2937;
-  --color-beige: #E7DCCB;
+  --color-emerald: #1E3A8A;
+  --color-emerald-deep: #0F172A;
+  --color-gold: #B45309;
+  --color-gold-light: #D97706;
+  --color-ivory: #F8FAFC;
+  --color-charcoal: #1E293B;
+  --color-beige: #E2E8F0;
 }
 
 @layer base {
   :root {
-    --emerald: #0F3D2E;
-    --emerald-deep: #0A2B20;
-    --gold: #D4AF37;
-    --gold-light: #E8C766;
-    --ivory: #F8F5F0;
-    --charcoal: #1F2937;
-    --beige: #E7DCCB;
+    --emerald: #1E3A8A;
+    --emerald-deep: #0F172A;
+    --gold: #B45309;
+    --gold-light: #D97706;
+    --ivory: #F8FAFC;
+    --charcoal: #1E293B;
+    --beige: #E2E8F0;
   }
   * { 
     scroll-behavior: smooth; 

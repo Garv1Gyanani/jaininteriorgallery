@@ -81,7 +81,7 @@ const CaseStudies = () => {
         </div>
 
         <div className="mt-14 text-center reveal">
-          <a href="https://wa.me/919168047444?text=Hi%20Styler%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 text-sm tracking-wide bg-[#25D366] text-white">
+          <a href="https://wa.me/919024277018?text=Hi%20Jain Interior Gallery%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 text-sm tracking-wide bg-[#25D366] text-white">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4c-4.9 0-8.9 4-8.9 8.9 0 1.57.4 3.1 1.18 4.45L3 21l3.77-1.28a8.9 8.9 0 0 0 5.28 1.71h.01c4.9 0 8.9-4 8.9-8.9 0-2.38-.94-4.62-2.36-6.21ZM12.06 19.9h-.01a7.3 7.3 0 0 1-4.7-1.71l-.34-.2-2.79.95.93-2.72-.22-.35a7.36 7.36 0 0 1-1.13-3.98c0-4.06 3.3-7.36 7.37-7.36a7.3 7.3 0 0 1 5.2 2.16 7.28 7.28 0 0 1 2.15 5.19c0 4.06-3.3 7.36-7.36 7.36Z"/></svg>
             Discuss a Project on WhatsApp
           </a>

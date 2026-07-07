@@ -61,10 +61,10 @@ function App() {
       <footer className="py-10 px-6 lg:px-10 bg-[var(--emerald)] border-t border-[rgba(212,175,55,0.2)]">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
-            <span className="font-display text-lg tracking-wide text-[var(--ivory)]">STYLER</span>
-            <span className="text-[10px] tracking-[0.3em] text-[var(--gold)]">INTERIOR DESIGN STUDIO</span>
+            <span className="font-display text-lg tracking-wide text-[var(--ivory)]">Jain Interior Gallery</span>
+            <span className="text-[10px] tracking-[0.3em] text-[var(--gold)]">INVISIBLE GRILLS & FURNITURE</span>
           </div>
-          <p className="text-xs text-[var(--beige)]">&copy; {new Date().getFullYear()} Styler Interior Design Studio. All rights reserved.</p>
+          <p className="text-xs text-[var(--beige)]">&copy; {new Date().getFullYear()} Jain Interior Gallery. All rights reserved.</p>
           
           {/* Mobile Footer attribution & social */}
           <div className="flex flex-col items-center md:items-end gap-3 text-center md:text-right">
@@ -77,7 +77,7 @@ function App() {
               Demo Website by <span className="underline text-[var(--gold)]">Upfora</span>
             </a>
             <span className="text-[9px] text-[var(--beige)] opacity-75">
-              Not affiliated with Styler Interior Design
+              Not affiliated with Jain Interior Gallery
             </span>
             <div className="flex gap-4 mt-2 md:mt-1">
               {/* Instagram placeholder link */}
@@ -102,7 +102,7 @@ function App() {
           </svg>
         </span>
         <span className="text-[9px] text-[var(--beige)] mt-0.5 opacity-80 leading-none">
-          Not affiliated with Styler Interior Design
+          Not affiliated with Jain Interior Gallery
         </span>
       </a>
     </>
